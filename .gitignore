@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+*.pt
+.env*
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Node
+node_modules/
+
+# Video files (too large for git)
+*.mp4
+*.avi
+*.mov
+data/videos/
+video/
+
+# Binary presentation files
+*.pptx
+*.pdf
+
+# Pytest cache
+.pytest_cache/

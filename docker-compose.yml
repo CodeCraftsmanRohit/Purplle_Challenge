@@ -1,0 +1,59 @@
+version: "3.9"
+
+services:
+  pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: store_pipeline
+    volumes:
+      - ./data/videos:/app/data/videos:ro
+      - ./data/events:/app/data/events
+      - ./data/sales:/app/data/sales:ro
+    environment:
+      - CAMERAS=CAM_1,CAM_2,CAM_3,CAM_4,CAM_5
+      - CONFIDENCE=0.4
+      - LOG_LEVEL=INFO
+    command: python pipeline/run_pipeline.py --store all
+    networks:
+      - store_net
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: store_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data/events:/app/data/events:ro
+      - ./data/sales:/app/data/sales:ro
+    env_file:
+      - .env
+    depends_on:
+      - pipeline
+    command: uvicorn api.main:app --host 0.0.0.0 --port 8000 --reload
+    networks:
+      - store_net
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: store_dashboard
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data/events:/app/data/events:ro
+      - ./data/sales:/app/data/sales:ro
+    env_file:
+      - .env
+    depends_on:
+      - api
+    command: streamlit run dashboard/app.py --server.port 8501 --server.address 0.0.0.0
+    networks:
+      - store_net
+
+networks:
+  store_net:
+    driver: bridge
