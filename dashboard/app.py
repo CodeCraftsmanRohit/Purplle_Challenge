@@ -7,6 +7,7 @@ World-class Streamlit dashboard with:
   • Ask Your Store (Conversational Analytics)
 """
 
+import os
 import sys
 import time
 import json
@@ -20,7 +21,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 from config import API_PORT, STORE_NAME, STORE_DATE, LAYOUTS_DIR, STORE2_LAYOUT_PNG, STORE_LAYOUT_PNG
 
-API_BASE = f"http://localhost:{API_PORT}"
+# On Render, set API_URL env var to the deployed API service URL.
+# Locally falls back to localhost.
+API_BASE = os.environ.get("API_URL", f"http://localhost:{API_PORT}")
 
 # ── Page config ───────────────────────────────────────────────────────────────
 st.set_page_config(
@@ -219,10 +222,10 @@ with st.sidebar:
     st.divider()
 
     st.markdown("#### 🔗 Quick Links")
-    st.markdown(f"📄 [API Docs](http://localhost:{API_PORT}/docs)")
-    st.markdown(f"📊 [Full Metrics](http://localhost:{API_PORT}/metrics)")
-    st.markdown(f"🤖 [AI Context](http://localhost:{API_PORT}/ai-context)")
-    st.markdown(f"📈 [Predictions](http://localhost:{API_PORT}/predict)")
+    st.markdown(f"📄 [API Docs]({API_BASE}/docs)")
+    st.markdown(f"📊 [Full Metrics]({API_BASE}/metrics)")
+    st.markdown(f"🤖 [AI Context]({API_BASE}/ai-context)")
+    st.markdown(f"📈 [Predictions]({API_BASE}/predict)")
 
     st.divider()
     st.markdown("#### ⚙️ System")

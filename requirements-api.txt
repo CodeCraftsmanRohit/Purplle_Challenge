@@ -1,0 +1,31 @@
+# Render deployment requirements (API + Dashboard only)
+# Pipeline (YOLOv8, OpenCV) runs locally — not on Render
+
+# API
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.0.0
+
+# Data
+numpy>=1.26.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+# AI / LLM
+openai>=1.30.0
+
+# Utilities
+python-multipart>=0.0.9
+aiofiles>=23.2.1
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+loguru>=0.7.2
+
+# Dashboard
+streamlit>=1.32.0
+plotly>=5.18.0
+requests>=2.31.0
+
+# Testing
+pytest>=8.0.0
+httpx>=0.27.0
