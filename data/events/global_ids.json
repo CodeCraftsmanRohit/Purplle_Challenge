@@ -1,0 +1,988 @@
+{
+  "mapping": {
+    "CAM_2:1": 1,
+    "CAM_2:2": 2,
+    "CAM_2:3": 3,
+    "CAM_2:4": 4,
+    "CAM_2:5": 5,
+    "CAM_1:1": 4,
+    "CAM_1:2": 6,
+    "CAM_3:1": 7,
+    "S2_CAM_ENTRY2:1": 8,
+    "S2_CAM_ENTRY2:2": 9,
+    "CAM_5:1": 6,
+    "CAM_2:7": 10,
+    "S2_CAM_ENTRY1:2": 11,
+    "CAM_3:10": 12,
+    "S2_CAM_ENTRY2:9": 13,
+    "S2_CAM_ENTRY2:15": 14,
+    "S2_CAM_ENTRY1:13": 15,
+    "CAM_3:23": 16,
+    "S2_CAM_ENTRY2:21": 17,
+    "CAM_2:18": 18,
+    "S2_CAM_BILLING:16": 19,
+    "S2_CAM_ENTRY2:29": 20,
+    "CAM_2:26": 21,
+    "CAM_2:27": 22,
+    "S2_CAM_ENTRY2:31": 23,
+    "S2_CAM_ENTRY2:46": 24,
+    "CAM_2:44": 25,
+    "CAM_2:47": 16,
+    "S2_CAM_ENTRY2:52": 26,
+    "S2_CAM_BILLING:22": 20,
+    "CAM_5:50": 27,
+    "S2_CAM_ENTRY1:32": 28,
+    "S2_CAM_ENTRY1:33": 29,
+    "S2_CAM_BILLING:24": 30,
+    "S2_CAM_ENTRY1:41": 31,
+    "S2_CAM_ENTRY1:42": 32,
+    "S2_CAM_ENTRY1:45": 33,
+    "S2_CAM_BILLING:33": 8,
+    "CAM_2:64": 34,
+    "S2_CAM_ENTRY1:49": 35,
+    "S2_CAM_ENTRY2:69": 36,
+    "S2_CAM_ENTRY1:51": 37,
+    "S2_CAM_ENTRY1:53": 38,
+    "CAM_5:74": 39,
+    "CAM_2:82": 40,
+    "S2_CAM_ENTRY1:56": 41,
+    "S2_CAM_BILLING:38": 11,
+    "S2_CAM_ENTRY1:58": 42,
+    "S2_CAM_ENTRY2:84": 11,
+    "CAM_3:87": 43,
+    "S2_CAM_ENTRY2:85": 44,
+    "S2_CAM_ENTRY1:63": 45,
+    "S2_CAM_ENTRY1:65": 46,
+    "CAM_5:86": 47,
+    "CAM_3:96": 48,
+    "CAM_2:91": 49,
+    "S2_CAM_ENTRY1:70": 13,
+    "S2_CAM_ENTRY1:71": 50,
+    "S2_CAM_ENTRY1:72": 51,
+    "S2_CAM_ENTRY2:95": 52,
+    "S2_CAM_ENTRY1:75": 53,
+    "S2_CAM_ENTRY1:77": 54,
+    "S2_CAM_ENTRY2:99": 55,
+    "S2_CAM_ENTRY2:101": 56,
+    "S2_CAM_ENTRY2:103": 57,
+    "CAM_2:100": 58,
+    "CAM_5:98": 59,
+    "S2_CAM_ENTRY1:83": 60,
+    "S2_CAM_ENTRY2:113": 61,
+    "CAM_1:108": 62,
+    "CAM_1:109": 63,
+    "CAM_2:111": 64,
+    "S2_CAM_ENTRY2:117": 65,
+    "CAM_3:122": 66,
+    "S2_CAM_ENTRY1:88": 67,
+    "CAM_1:118": 59,
+    "S2_CAM_ZONE:120": 68,
+    "S2_CAM_ENTRY2:125": 30,
+    "S2_CAM_ZONE:123": 69,
+    "CAM_1:126": 70,
+    "S2_CAM_ENTRY2:129": 71,
+    "S2_CAM_ZONE:127": 72,
+    "S2_CAM_ENTRY2:136": 73,
+    "S2_CAM_ZONE:135": 74,
+    "CAM_1:134": 75,
+    "CAM_2:130": 76,
+    "CAM_2:133": 77,
+    "S2_CAM_ZONE:139": 78,
+    "S2_CAM_ENTRY1:97": 8,
+    "S2_CAM_ENTRY2:146": 79,
+    "CAM_3:154": 80,
+    "S2_CAM_BILLING:55": 9,
+    "S2_CAM_ENTRY2:155": 51,
+    "CAM_3:169": 60,
+    "CAM_1:151": 81,
+    "S2_CAM_ZONE:153": 82,
+    "S2_CAM_BILLING:64": 56,
+    "S2_CAM_ENTRY2:165": 83,
+    "S2_CAM_ENTRY2:168": 84,
+    "CAM_1:158": 39,
+    "CAM_3:182": 45,
+    "CAM_1:162": 85,
+    "S2_CAM_BILLING:68": 50,
+    "S2_CAM_ENTRY2:178": 86,
+    "CAM_2:166": 87,
+    "CAM_3:194": 88,
+    "CAM_3:195": 3,
+    "S2_CAM_ENTRY2:183": 89,
+    "S2_CAM_ENTRY2:185": 90,
+    "S2_CAM_ENTRY2:186": 91,
+    "CAM_2:174": 92,
+    "CAM_2:175": 93,
+    "CAM_5:172": 85,
+    "CAM_2:180": 94,
+    "CAM_5:176": 95,
+    "S2_CAM_ZONE:196": 96,
+    "CAM_2:187": 97,
+    "S2_CAM_ZONE:202": 98,
+    "S2_CAM_ENTRY2:210": 99,
+    "S2_CAM_ZONE:208": 100,
+    "CAM_1:209": 101,
+    "S2_CAM_ENTRY2:219": 102,
+    "S2_CAM_ENTRY2:222": 103,
+    "S2_CAM_ENTRY2:229": 104,
+    "CAM_2:200": 105,
+    "CAM_1:234": 106,
+    "S2_CAM_ENTRY1:131": 107,
+    "S2_CAM_ENTRY1:132": 108,
+    "CAM_1:243": 92,
+    "S2_CAM_ZONE:251": 109,
+    "CAM_1:252": 110,
+    "CAM_2:218": 111,
+    "CAM_2:223": 112,
+    "S2_CAM_ENTRY2:263": 113,
+    "CAM_1:259": 114,
+    "S2_CAM_ENTRY2:268": 115,
+    "S2_CAM_ENTRY2:278": 116,
+    "CAM_2:239": 117,
+    "S2_CAM_ENTRY1:144": 118,
+    "S2_CAM_ZONE:276": 119,
+    "CAM_2:241": 120,
+    "CAM_5:250": 121,
+    "S2_CAM_ENTRY1:147": 122,
+    "CAM_2:244": 123,
+    "S2_CAM_ENTRY1:148": 124,
+    "S2_CAM_ZONE:286": 4,
+    "S2_CAM_ZONE:288": 125,
+    "CAM_1:293": 126,
+    "CAM_2:253": 127,
+    "CAM_3:334": 46,
+    "S2_CAM_ENTRY1:150": 9,
+    "S2_CAM_ENTRY2:304": 128,
+    "S2_CAM_ENTRY2:305": 129,
+    "CAM_3:338": 130,
+    "CAM_1:306": 131,
+    "S2_CAM_ENTRY1:152": 132,
+    "S2_CAM_ZONE:302": 75,
+    "CAM_2:262": 133,
+    "S2_CAM_ENTRY2:312": 134,
+    "CAM_3:345": 13,
+    "S2_CAM_ENTRY2:314": 135,
+    "CAM_1:317": 136,
+    "S2_CAM_ENTRY1:157": 137,
+    "S2_CAM_ZONE:315": 138,
+    "CAM_3:354": 139,
+    "CAM_2:272": 140,
+    "CAM_1:321": 141,
+    "S2_CAM_ENTRY1:159": 142,
+    "S2_CAM_ZONE:318": 143,
+    "S2_CAM_ENTRY1:161": 36,
+    "CAM_5:290": 144,
+    "S2_CAM_ENTRY1:164": 145,
+    "CAM_3:367": 146,
+    "S2_CAM_ENTRY1:171": 147,
+    "S2_CAM_ENTRY2:347": 148,
+    "CAM_1:348": 149,
+    "CAM_1:349": 150,
+    "CAM_2:291": 84,
+    "CAM_1:351": 151,
+    "CAM_5:308": 152,
+    "S2_CAM_ENTRY2:353": 50,
+    "S2_CAM_ENTRY2:356": 153,
+    "S2_CAM_ENTRY2:357": 154,
+    "CAM_3:407": 111,
+    "S2_CAM_ENTRY2:366": 33,
+    "S2_CAM_ZONE:365": 155,
+    "S2_CAM_ENTRY2:377": 156,
+    "S2_CAM_ZONE:370": 157,
+    "S2_CAM_ENTRY2:378": 28,
+    "CAM_1:381": 158,
+    "S2_CAM_ENTRY1:190": 43,
+    "S2_CAM_ENTRY1:192": 61,
+    "S2_CAM_ENTRY2:382": 159,
+    "S2_CAM_ENTRY2:383": 160,
+    "CAM_1:384": 161,
+    "S2_CAM_ENTRY1:193": 162,
+    "CAM_5:331": 163,
+    "S2_CAM_ENTRY2:385": 164,
+    "S2_CAM_ENTRY2:386": 137,
+    "S2_CAM_ZONE:379": 165,
+    "CAM_5:335": 166,
+    "CAM_2:324": 167,
+    "S2_CAM_ENTRY2:395": 168,
+    "S2_CAM_BILLING:101": 91,
+    "S2_CAM_ENTRY2:399": 169,
+    "S2_CAM_ZONE:390": 170,
+    "S2_CAM_ENTRY2:404": 171,
+    "S2_CAM_ENTRY1:203": 130,
+    "S2_CAM_ZONE:400": 172,
+    "S2_CAM_ZONE:405": 173,
+    "S2_CAM_ENTRY2:411": 174,
+    "S2_CAM_ENTRY2:414": 175,
+    "S2_CAM_ENTRY2:415": 176,
+    "S2_CAM_ENTRY2:418": 177,
+    "S2_CAM_ENTRY2:419": 178,
+    "S2_CAM_BILLING:104": 179,
+    "S2_CAM_ZONE:413": 180,
+    "CAM_3:461": 167,
+    "CAM_2:340": 57,
+    "S2_CAM_ZONE:420": 181,
+    "CAM_5:358": 136,
+    "S2_CAM_ENTRY2:424": 46,
+    "S2_CAM_ZONE:423": 182,
+    "S2_CAM_ENTRY2:433": 183,
+    "S2_CAM_ENTRY1:213": 184,
+    "S2_CAM_ZONE:430": 185,
+    "S2_CAM_ENTRY1:214": 186,
+    "S2_CAM_ENTRY2:434": 187,
+    "S2_CAM_ENTRY1:217": 188,
+    "CAM_5:369": 149,
+    "S2_CAM_ENTRY1:221": 189,
+    "S2_CAM_ENTRY2:443": 190,
+    "S2_CAM_ENTRY1:226": 191,
+    "CAM_1:447": 192,
+    "S2_CAM_ENTRY1:227": 89,
+    "CAM_3:499": 193,
+    "CAM_5:380": 194,
+    "S2_CAM_ENTRY2:449": 195,
+    "S2_CAM_ENTRY1:230": 196,
+    "S2_CAM_ENTRY1:236": 88,
+    "S2_CAM_ENTRY2:453": 67,
+    "S2_CAM_ENTRY1:237": 153,
+    "S2_CAM_ENTRY2:455": 189,
+    "S2_CAM_ENTRY2:456": 197,
+    "S2_CAM_BILLING:106": 65,
+    "S2_CAM_ENTRY1:238": 24,
+    "S2_CAM_ENTRY2:459": 198,
+    "S2_CAM_BILLING:107": 116,
+    "S2_CAM_ENTRY1:240": 159,
+    "CAM_3:9": 199,
+    "S2_CAM_ENTRY2:471": 200,
+    "S2_CAM_ZONE:470": 201,
+    "CAM_2:373": 202,
+    "S2_CAM_ENTRY1:242": 146,
+    "S2_CAM_ENTRY1:246": 203,
+    "S2_CAM_ENTRY1:247": 204,
+    "S2_CAM_ENTRY2:480": 205,
+    "S2_CAM_ENTRY2:485": 206,
+    "S2_CAM_ZONE:482": 207,
+    "S2_CAM_ENTRY1:254": 139,
+    "S2_CAM_ENTRY1:255": 200,
+    "S2_CAM_ENTRY1:256": 208,
+    "S2_CAM_ENTRY2:495": 209,
+    "S2_CAM_BILLING:109": 205,
+    "S2_CAM_ENTRY1:258": 199,
+    "S2_CAM_ENTRY1:260": 210,
+    "S2_CAM_ZONE:501": 211,
+    "S2_CAM_ENTRY1:261": 183,
+    "S2_CAM_ENTRY2:503": 186,
+    "S2_CAM_ENTRY1:264": 212,
+    "S2_CAM_ENTRY1:266": 213,
+    "S2_CAM_ENTRY2:4": 214,
+    "CAM_5:442": 70,
+    "S2_CAM_ENTRY1:269": 215,
+    "S2_CAM_ENTRY1:273": 216,
+    "S2_CAM_ENTRY2:12": 217,
+    "S2_CAM_ENTRY2:14": 218,
+    "S2_CAM_ZONE:13": 219,
+    "CAM_3:37": 220,
+    "S2_CAM_ENTRY1:282": 221,
+    "S2_CAM_ENTRY1:284": 222,
+    "S2_CAM_ENTRY1:289": 223,
+    "S2_CAM_ZONE:20": 16,
+    "CAM_1:29": 224,
+    "CAM_2:444": 225,
+    "S2_CAM_ENTRY2:25": 226,
+    "S2_CAM_ENTRY1:294": 227,
+    "S2_CAM_ENTRY1:299": 228,
+    "CAM_2:452": 229,
+    "CAM_3:42": 127,
+    "CAM_2:454": 230,
+    "CAM_5:494": 75,
+    "CAM_2:458": 231,
+    "CAM_2:463": 232,
+    "CAM_5:5": 233,
+    "CAM_2:479": 234,
+    "CAM_5:15": 224,
+    "S2_CAM_ENTRY1:328": 235,
+    "S2_CAM_ENTRY1:333": 236,
+    "CAM_2:498": 237,
+    "S2_CAM_ENTRY1:341": 238,
+    "S2_CAM_ENTRY1:346": 239,
+    "CAM_2:10": 240,
+    "CAM_2:11": 241,
+    "S2_CAM_ZONE:44": 242,
+    "CAM_5:32": 243,
+    "S2_CAM_BILLING:118": 244,
+    "S2_CAM_ENTRY1:360": 71,
+    "CAM_1:47": 245,
+    "S2_CAM_ZONE:46": 106,
+    "S2_CAM_ENTRY1:364": 246,
+    "CAM_3:52": 247,
+    "S2_CAM_BILLING:122": 248,
+    "S2_CAM_ENTRY1:376": 90,
+    "CAM_2:21": 249,
+    "S2_CAM_BILLING:123": 89,
+    "CAM_5:39": 114,
+    "CAM_2:30": 250,
+    "S2_CAM_ENTRY1:394": 251,
+    "S2_CAM_BILLING:127": 252,
+    "CAM_2:35": 253,
+    "S2_CAM_ENTRY1:437": 14,
+    "CAM_3:71": 254,
+    "S2_CAM_ENTRY1:440": 103,
+    "CAM_3:74": 255,
+    "CAM_2:41": 256,
+    "S2_CAM_ENTRY1:450": 257,
+    "CAM_3:76": 258,
+    "CAM_3:79": 259,
+    "S2_CAM_ENTRY1:476": 260,
+    "CAM_2:43": 261,
+    "CAM_3:81": 118,
+    "CAM_1:75": 262,
+    "CAM_2:45": 263,
+    "S2_CAM_ENTRY1:497": 264,
+    "S2_CAM_ZONE:77": 265,
+    "CAM_3:88": 266,
+    "CAM_5:53": 267,
+    "CAM_3:89": 268,
+    "S2_CAM_ZONE:78": 269,
+    "CAM_1:83": 270,
+    "CAM_1:84": 271,
+    "S2_CAM_BILLING:137": 208,
+    "CAM_1:86": 272,
+    "CAM_5:58": 158,
+    "CAM_3:93": 213,
+    "S2_CAM_BILLING:139": 273,
+    "CAM_2:49": 274,
+    "S2_CAM_ZONE:82": 275,
+    "CAM_5:67": 45,
+    "CAM_2:50": 276,
+    "CAM_1:91": 277,
+    "CAM_2:51": 278,
+    "CAM_1:92": 279,
+    "CAM_1:94": 280,
+    "CAM_1:95": 281,
+    "CAM_2:54": 282,
+    "CAM_1:97": 109,
+    "CAM_2:62": 283,
+    "CAM_2:66": 284,
+    "S2_CAM_BILLING:140": 285,
+    "CAM_1:98": 286,
+    "CAM_2:69": 151,
+    "CAM_1:105": 287,
+    "CAM_2:70": 288,
+    "CAM_2:72": 85,
+    "CAM_2:73": 289,
+    "CAM_5:90": 290,
+    "CAM_1:110": 291,
+    "CAM_3:111": 292,
+    "CAM_3:112": 260,
+    "CAM_1:113": 293,
+    "CAM_3:119": 294,
+    "CAM_3:121": 246,
+    "CAM_5:102": 262,
+    "CAM_3:125": 76,
+    "CAM_3:126": 145,
+    "CAM_3:128": 93,
+    "CAM_3:130": 295,
+    "CAM_3:132": 225,
+    "CAM_3:135": 296,
+    "CAM_3:136": 297
+  },
+  "summary": {
+    "unique_people": 297,
+    "total_local_tracks": 382,
+    "cross_camera": [
+      {
+        "global_id": 4,
+        "cameras": [
+          "CAM_1",
+          "CAM_2",
+          "S2_CAM_ZONE"
+        ],
+        "appearances": 3
+      },
+      {
+        "global_id": 8,
+        "cameras": [
+          "S2_CAM_BILLING",
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 3
+      },
+      {
+        "global_id": 9,
+        "cameras": [
+          "S2_CAM_BILLING",
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 3
+      },
+      {
+        "global_id": 11,
+        "cameras": [
+          "S2_CAM_BILLING",
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 3
+      },
+      {
+        "global_id": 13,
+        "cameras": [
+          "CAM_3",
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 3
+      },
+      {
+        "global_id": 16,
+        "cameras": [
+          "CAM_2",
+          "CAM_3",
+          "S2_CAM_ZONE"
+        ],
+        "appearances": 3
+      },
+      {
+        "global_id": 45,
+        "cameras": [
+          "CAM_3",
+          "CAM_5",
+          "S2_CAM_ENTRY1"
+        ],
+        "appearances": 3
+      },
+      {
+        "global_id": 46,
+        "cameras": [
+          "CAM_3",
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 3
+      },
+      {
+        "global_id": 50,
+        "cameras": [
+          "S2_CAM_BILLING",
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 3
+      },
+      {
+        "global_id": 75,
+        "cameras": [
+          "CAM_1",
+          "CAM_5",
+          "S2_CAM_ZONE"
+        ],
+        "appearances": 3
+      },
+      {
+        "global_id": 85,
+        "cameras": [
+          "CAM_1",
+          "CAM_2",
+          "CAM_5"
+        ],
+        "appearances": 3
+      },
+      {
+        "global_id": 89,
+        "cameras": [
+          "S2_CAM_BILLING",
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 3
+      },
+      {
+        "global_id": 3,
+        "cameras": [
+          "CAM_2",
+          "CAM_3"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 6,
+        "cameras": [
+          "CAM_1",
+          "CAM_5"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 14,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 20,
+        "cameras": [
+          "S2_CAM_BILLING",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 24,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 28,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 30,
+        "cameras": [
+          "S2_CAM_BILLING",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 33,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 36,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 39,
+        "cameras": [
+          "CAM_1",
+          "CAM_5"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 43,
+        "cameras": [
+          "CAM_3",
+          "S2_CAM_ENTRY1"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 51,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 56,
+        "cameras": [
+          "S2_CAM_BILLING",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 57,
+        "cameras": [
+          "CAM_2",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 59,
+        "cameras": [
+          "CAM_1",
+          "CAM_5"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 60,
+        "cameras": [
+          "CAM_3",
+          "S2_CAM_ENTRY1"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 61,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 65,
+        "cameras": [
+          "S2_CAM_BILLING",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 67,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 70,
+        "cameras": [
+          "CAM_1",
+          "CAM_5"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 71,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 76,
+        "cameras": [
+          "CAM_2",
+          "CAM_3"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 84,
+        "cameras": [
+          "CAM_2",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 88,
+        "cameras": [
+          "CAM_3",
+          "S2_CAM_ENTRY1"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 90,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 91,
+        "cameras": [
+          "S2_CAM_BILLING",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 92,
+        "cameras": [
+          "CAM_1",
+          "CAM_2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 93,
+        "cameras": [
+          "CAM_2",
+          "CAM_3"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 103,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 106,
+        "cameras": [
+          "CAM_1",
+          "S2_CAM_ZONE"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 109,
+        "cameras": [
+          "CAM_1",
+          "S2_CAM_ZONE"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 111,
+        "cameras": [
+          "CAM_2",
+          "CAM_3"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 114,
+        "cameras": [
+          "CAM_1",
+          "CAM_5"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 116,
+        "cameras": [
+          "S2_CAM_BILLING",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 118,
+        "cameras": [
+          "CAM_3",
+          "S2_CAM_ENTRY1"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 127,
+        "cameras": [
+          "CAM_2",
+          "CAM_3"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 130,
+        "cameras": [
+          "CAM_3",
+          "S2_CAM_ENTRY1"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 136,
+        "cameras": [
+          "CAM_1",
+          "CAM_5"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 137,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 139,
+        "cameras": [
+          "CAM_3",
+          "S2_CAM_ENTRY1"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 145,
+        "cameras": [
+          "CAM_3",
+          "S2_CAM_ENTRY1"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 146,
+        "cameras": [
+          "CAM_3",
+          "S2_CAM_ENTRY1"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 149,
+        "cameras": [
+          "CAM_1",
+          "CAM_5"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 151,
+        "cameras": [
+          "CAM_1",
+          "CAM_2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 153,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 158,
+        "cameras": [
+          "CAM_1",
+          "CAM_5"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 159,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 167,
+        "cameras": [
+          "CAM_2",
+          "CAM_3"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 183,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 186,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 189,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 199,
+        "cameras": [
+          "CAM_3",
+          "S2_CAM_ENTRY1"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 200,
+        "cameras": [
+          "S2_CAM_ENTRY1",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 205,
+        "cameras": [
+          "S2_CAM_BILLING",
+          "S2_CAM_ENTRY2"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 208,
+        "cameras": [
+          "S2_CAM_BILLING",
+          "S2_CAM_ENTRY1"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 213,
+        "cameras": [
+          "CAM_3",
+          "S2_CAM_ENTRY1"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 224,
+        "cameras": [
+          "CAM_1",
+          "CAM_5"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 225,
+        "cameras": [
+          "CAM_2",
+          "CAM_3"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 246,
+        "cameras": [
+          "CAM_3",
+          "S2_CAM_ENTRY1"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 260,
+        "cameras": [
+          "CAM_3",
+          "S2_CAM_ENTRY1"
+        ],
+        "appearances": 2
+      },
+      {
+        "global_id": 262,
+        "cameras": [
+          "CAM_1",
+          "CAM_5"
+        ],
+        "appearances": 2
+      }
+    ]
+  }
+}

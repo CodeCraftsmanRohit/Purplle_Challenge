@@ -1,0 +1,86 @@
+{
+  "stores_processed": [
+    "ST1008",
+    "ST1076"
+  ],
+  "cameras_processed": 9,
+  "total_entries": 30,
+  "total_exits": 39,
+  "staff_detected": 0,
+  "unique_people_reid": 297,
+  "cross_camera_matches": 73,
+  "per_camera": [
+    {
+      "camera": "S2_CAM_ENTRY1",
+      "store_id": "ST1076",
+      "entries": 3,
+      "exits": 4,
+      "staff": 0,
+      "id_end": 50080
+    },
+    {
+      "camera": "S2_CAM_ENTRY2",
+      "store_id": "ST1076",
+      "entries": 10,
+      "exits": 6,
+      "staff": 0,
+      "id_end": 60077
+    },
+    {
+      "camera": "CAM_2",
+      "store_id": "ST1008",
+      "entries": 8,
+      "exits": 9,
+      "staff": 0,
+      "id_end": 10061
+    },
+    {
+      "camera": "S2_CAM_ZONE",
+      "store_id": "ST1076",
+      "entries": 0,
+      "exits": 1,
+      "staff": 0,
+      "id_end": 70036
+    },
+    {
+      "camera": "CAM_5",
+      "store_id": "ST1008",
+      "entries": 1,
+      "exits": 4,
+      "staff": 0,
+      "id_end": 40026
+    },
+    {
+      "camera": "CAM_4",
+      "store_id": "ST1008",
+      "entries": 0,
+      "exits": 0,
+      "staff": 0,
+      "id_end": 30000
+    },
+    {
+      "camera": "CAM_1",
+      "store_id": "ST1008",
+      "entries": 1,
+      "exits": 1,
+      "staff": 0,
+      "id_end": 40
+    },
+    {
+      "camera": "CAM_3",
+      "store_id": "ST1008",
+      "entries": 7,
+      "exits": 12,
+      "staff": 0,
+      "id_end": 20042
+    },
+    {
+      "camera": "S2_CAM_BILLING",
+      "store_id": "ST1076",
+      "entries": 0,
+      "exits": 2,
+      "staff": 0,
+      "id_end": 80020
+    }
+  ]
+}
